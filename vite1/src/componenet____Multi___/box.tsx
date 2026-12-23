@@ -14,6 +14,7 @@ function Fu_boxcomp(propsat: prop1) {
         {propsat.children}
       
       this is box
+      the app is in developping yet
     </article>
   )
 }
